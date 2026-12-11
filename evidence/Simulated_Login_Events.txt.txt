@@ -1,0 +1,30 @@
+SIMULATED LOGIN EVENT RECORDS
+
+Case ID: DFI-001
+Evidence ID: E-002
+
+Event 1:
+Time: 09:00
+Activity: Failed login
+Account: Admin
+Source IP: 192.0.2.10
+
+Event 2:
+Time: 09:02
+Activity: Failed login
+Account: Admin
+Source IP: 192.0.2.10
+
+Event 3:
+Time: 09:03
+Activity: Failed login
+Account: Admin
+Source IP: 192.0.2.10
+
+Event 4:
+Time: 09:05
+Activity: Successful login
+Account: Admin
+Source IP: 192.0.2.10
+
+Note: All records are simulated for educational purposes.

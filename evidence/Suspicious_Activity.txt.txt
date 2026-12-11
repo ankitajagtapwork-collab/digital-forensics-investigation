@@ -1,0 +1,13 @@
+SIMULATED DIGITAL FORENSIC EVIDENCE
+
+Case ID: DFI-001
+
+Event: Suspicious login activity
+Date: 08 December 2026
+Source: Simulated system log
+
+Activity:
+Multiple unsuccessful login attempts were recorded
+followed by a successful login.
+
+Status: Sample evidence created for educational use.

@@ -1,0 +1,2 @@
+Name,"Modified Time","Change Time","Access Time","Created Time",Size,"Flags(Dir)","Flags(Meta)",Known,Location,"MD5 Hash","SHA-256 Hash","MIME Type",Extension
+"Suspicious_Activity.txt.txt","0000-00-00 00:00:00","0000-00-00 00:00:00","0000-00-00 00:00:00","0000-00-00 00:00:00",299,Allocated,Allocated,unknown,"/LogicalFileSet2/Suspicious_Activity.txt.txt","19b0c2b8b4c74156bad801c2758d3597","ddda3eb31905ac951328961832116b42536972a79fc1755b4d0108456f5697ac",text/plain,txt
