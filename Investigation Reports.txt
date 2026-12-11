@@ -1,0 +1,159 @@
+DIGITAL FORENSICS INVESTIGATION REPORT
+
+Case ID: DFI-001
+Case Type: Simulated Digital Forensics Investigation
+Investigator: Ankita Jagtap
+Status: In Progress
+
+---
+
+1. Incident Overview
+
+This project involves a simulated digital forensics investigation conducted to examine digital evidence and identify suspicious authentication activity.
+
+Two simulated evidence files were examined using Autopsy. The investigation focused on examining file contents, analysing metadata, identifying suspicious login patterns, and verifying evidence integrity through cryptographic hashing.
+
+2. Investigation Objectives
+
+The main objectives of this investigation were:
+
+1. Identify and examine relevant digital evidence.
+2. Analyse file metadata and evidence properties.
+3. Identify suspicious activities within simulated login records.
+4. Calculate and verify cryptographic hash values.
+5. Maintain evidence documentation and chain-of-custody records.
+6. Prepare an investigation report based on the examination results.
+
+3. Tools Used
+
+- Autopsy: Used for digital evidence examination and metadata analysis.
+- Windows PowerShell: Used to calculate MD5 and SHA-256 hash values and independently verify evidence integrity.
+
+4. Evidence Description
+
+Evidence E-001
+
+File Name: Suspicious_Activity.txt.txt
+File Size: 299 bytes
+MIME Type: text/plain
+File Status: Allocated
+Examination Tool: Autopsy
+
+Description:
+
+This file contains a simulated report describing multiple unsuccessful login attempts followed by a successful login.
+
+The file was examined using Autopsy. Its metadata was recorded, and its SHA-256 hash was calculated using Windows PowerShell.
+
+Evidence E-002
+
+File Name: Simulated_Login_Events.txt
+File Size: 488 bytes
+MIME Type: text/plain
+File Status: Allocated
+Logical Location: Logical File Set 5
+Examination Tool: Autopsy
+
+Description:
+
+This file contains four simulated login records:
+
+- Three unsuccessful login attempts.
+- One successful login attempt.
+- All events involve the Admin account.
+- All events originate from the same source IP address: 192.0.2.10.
+
+The records show a suspicious authentication pattern that may be consistent with password guessing.
+
+5. Evidence Examination and Integrity Verification
+
+5.1 Evidence E-001
+
+The file Suspicious_Activity.txt.txt was examined using Autopsy.
+
+Its metadata was reviewed, and its SHA-256 hash was calculated twice using Windows PowerShell.
+
+SHA-256 Hash:
+
+DDDA3EB31905AC951328961832116B42536972A79FC1755B4D0108456F5697AC
+
+Verification Result:
+
+Both SHA-256 calculations produced identical values.
+
+This confirmed that the file remained consistent between the two verification checks.
+
+5.2 Evidence E-002
+
+The file Simulated_Login_Events.txt was examined using Autopsy.
+
+Its metadata was reviewed, and MD5 and SHA-256 hash values were recorded.
+
+MD5 Hash:
+
+2C43403E97AC14E6A63510B31550E361
+
+SHA-256 Hash:
+
+5593D0655F09ED78A655359BC6BF846B9D9ED7F1D2F3D70912B49EEE5E4AC535
+
+Both hash values were independently calculated using Windows PowerShell.
+
+Verification Result:
+
+The MD5 and SHA-256 values calculated using PowerShell matched the corresponding values recorded by Autopsy.
+
+This confirmed that the recorded hash values were consistent across both tools.
+
+5.3 Metadata Export
+
+The examined evidence metadata was exported from Autopsy into CSV format.
+
+Export File: Evidence_Metadata.csv
+Format: CSV (Comma-Separated Values)
+Purpose: To preserve evidence metadata in a structured format for documentation and review.
+
+6. Investigation Findings
+
+The investigation produced the following findings:
+
+1. Two simulated digital evidence files were identified and examined.
+2. Both files were successfully examined using Autopsy.
+3. Metadata information, including file size, MIME type, and file status, was recorded.
+4. E-001 contained a simulated description of multiple unsuccessful login attempts followed by a successful login.
+5. E-002 contained three failed login attempts followed by one successful login for the Admin account.
+6. All four login records in E-002 originated from the same source IP address, 192.0.2.10.
+7. The login pattern may indicate a possible password-guessing attempt, but the simulated records do not establish that a real attack occurred.
+8. The SHA-256 hash of E-001 was calculated twice using PowerShell, and both values matched.
+9. The MD5 and SHA-256 hashes of E-002 matched between Autopsy and Windows PowerShell.
+10. Evidence metadata was exported from Autopsy in CSV format for documentation.
+
+7. Limitations
+
+1. The evidence files used in this investigation were created for educational and simulation purposes.
+2. The login records do not represent verified activity from a real Windows system.
+3. No conclusion about an actual security incident or unauthorised access can be established from these simulated records.
+4. The investigation focused on logical file examination and did not involve a complete forensic disk image.
+
+8. Conclusion
+
+This simulated digital forensics investigation demonstrated fundamental digital forensic procedures, including evidence identification, file examination, metadata analysis, cryptographic hashing, and integrity verification.
+
+Autopsy was used to examine the evidence files and review their metadata. Windows PowerShell was used to calculate and independently verify cryptographic hash values.
+
+The examination of simulated login records demonstrated how repeated failed authentication attempts followed by a successful login can represent a potentially suspicious activity pattern.
+
+The project provided practical experience in evidence handling, forensic documentation, metadata examination, and evidence integrity verification.
+
+9. Recommendations
+
+1. Preserve original digital evidence and avoid modifying it during examination.
+2. Calculate cryptographic hashes to support evidence integrity verification.
+3. Maintain accurate evidence logs and chain-of-custody documentation.
+4. Investigate repeated failed authentication attempts when examining real system logs.
+5. Use verified system logs and appropriate forensic sources in real-world investigations.
+6. Document every examination procedure and finding accurately.
+
+---
+
+End of Investigation Report

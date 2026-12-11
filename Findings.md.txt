@@ -1,0 +1,124 @@
+DIGITAL FORENSICS INVESTIGATION FINDINGS
+
+Case ID: DFI-001
+Investigator: Ankita Jagtap
+Investigation Type: Simulated Digital Forensics Investigation
+Status: In Progress
+
+---
+
+1. Investigation Summary
+
+This digital forensics investigation focuses on examining simulated digital evidence to identify and analyse suspicious activities.
+
+Two evidence files were examined using Autopsy. The investigation involved examining file contents, reviewing metadata, identifying suspicious login patterns, and verifying evidence integrity using cryptographic hashing.
+
+The objective was to understand basic digital forensic procedures, evidence examination, and investigation documentation.
+
+2. Suspicious Activities Identified
+
+The examination of the simulated evidence identified the following activities:
+
+1. Multiple unsuccessful login attempts targeting the Admin account.
+2. Three failed login attempts originating from the same source IP address (192.0.2.10).
+3. One successful login following the unsuccessful attempts.
+4. All four login records involved the same account and source IP address.
+
+Analysis:
+
+This authentication pattern may be consistent with a possible password-guessing attempt. However, the records are simulated and do not establish that a real attack or unauthorised access occurred.
+
+3. Digital Evidence Analysis
+
+Two simulated evidence files were examined during this investigation.
+
+Evidence E-001: Suspicious_Activity.txt.txt
+
+- Examination Tool: Autopsy
+- File Size: 299 bytes
+- MIME Type: text/plain
+- File Status: Allocated
+- Evidence Type: Simulated text file
+- SHA-256 hash calculated using Windows PowerShell.
+- Hash calculated twice, with both values matching.
+- Metadata examined and exported from Autopsy in CSV format.
+
+SHA-256 Hash:
+
+"DDDA3EB31905AC951328961832116B42536972A79FC1755B4D0108456F5697AC"
+
+Result: Both SHA-256 calculations produced identical values.
+
+Evidence E-002: Simulated_Login_Events.txt
+
+- Examination Tool: Autopsy
+- File Size: 488 bytes
+- MIME Type: text/plain
+- File Status: Allocated
+- Logical Location: Logical File Set 5
+- Evidence Type: Simulated text file
+- Contains four simulated login records.
+- Three failed login attempts followed by one successful login.
+- All records involve the Admin account.
+- All records show the source IP address 192.0.2.10.
+
+MD5 Hash:
+
+"2C43403E97AC14E6A63510B31550E361"
+
+SHA-256 Hash:
+
+"5593D0655F09ED78A655359BC6BF846B9D9ED7F1D2F3D70912B49EEE5E4AC535"
+
+Integrity Verification:
+
+- MD5 hash independently verified using Windows PowerShell.
+- SHA-256 hash independently verified using Windows PowerShell.
+- Both hash values matched the corresponding values recorded by Autopsy.
+
+Result: Evidence integrity verification was completed successfully.
+
+4. Investigation Results
+
+The investigation demonstrated the following:
+
+1. Identification and examination of two simulated digital evidence files.
+2. Examination of file metadata using Autopsy.
+3. Export of metadata into CSV format.
+4. Calculation and verification of SHA-256 hash values.
+5. Independent verification of MD5 and SHA-256 hash values for E-002.
+6. Identification of a suspicious authentication pattern in simulated login records.
+7. Documentation of evidence examination and chain-of-custody information.
+8. Preparation of a structured digital forensics investigation report.
+
+5. Investigation Limitations
+
+1. All evidence files used in this investigation were created for educational and simulation purposes.
+2. The login records do not represent verified activity from a real Windows system.
+3. The investigation does not establish that an actual cyberattack or unauthorised access occurred.
+4. The examination focused on logical file analysis and did not involve a complete forensic disk image.
+5. Deleted-file recovery and actual Windows event log analysis have not been performed as part of the completed investigation.
+
+6. Conclusion
+
+The simulated digital forensics investigation demonstrated fundamental procedures involved in digital evidence identification, examination, metadata analysis, and integrity verification.
+
+Autopsy was used to examine the evidence files and review their metadata. Windows PowerShell was used to calculate and independently verify cryptographic hash values.
+
+The examination of simulated login records demonstrated how repeated failed authentication attempts followed by a successful login can indicate a potentially suspicious authentication pattern.
+
+The project provided practical experience in digital forensic examination, evidence handling, cryptographic hashing, integrity verification, and investigation documentation.
+
+7. Recommendations
+
+1. Preserve original digital evidence and avoid modifying it during examination.
+2. Calculate cryptographic hashes to support evidence integrity verification.
+3. Maintain accurate evidence logs and chain-of-custody documentation.
+4. Investigate repeated failed login attempts when examining real system logs.
+5. Use verified system logs and appropriate forensic sources in real-world investigations.
+6. Document all examination procedures and findings accurately.
+7. Follow proper evidence preservation and handling procedures throughout an investigation.
+
+---
+
+End of Investigation Findings

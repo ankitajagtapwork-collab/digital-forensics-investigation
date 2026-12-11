@@ -1,0 +1,188 @@
+DIGITAL EVIDENCE LOG
+
+Case Name: Digital Forensics Investigation
+Case ID: DFI-001
+Investigator: Ankita Jagtap
+Investigation Type: Simulated Digital Forensics Investigation
+
+---
+
+1. Evidence Register
+
+Evidence ID| Evidence Description| Source| Status
+E-001| Suspicious_Activity.txt.txt| Simulated evidence file| Examined
+E-002| Simulated_Login_Events.txt| Simulated evidence file| Examined and Integrity Verified
+
+2. Evidence Handling Procedures
+
+The following procedures were followed during the investigation:
+
+- Record the details of each evidence item.
+- Preserve original evidence files.
+- Examine evidence using appropriate forensic tools.
+- Document examination activities and observations.
+- Calculate cryptographic hashes to support evidence integrity verification.
+- Maintain evidence logs and chain-of-custody documentation.
+
+---
+
+3. Evidence Examination
+
+Evidence E-001
+
+Evidence ID: E-001
+File Name: Suspicious_Activity.txt.txt
+Case ID: DFI-001
+Evidence Type: Simulated Text File
+Examination Tool: Autopsy
+Status: Successfully Added and Examined
+
+Description:
+
+The file contains simulated information describing multiple unsuccessful login attempts followed by a successful login.
+
+Evidence E-002
+
+Evidence ID: E-002
+File Name: Simulated_Login_Events.txt
+Case ID: DFI-001
+Evidence Type: Simulated Text File
+Examination Tool: Autopsy
+Status: Successfully Added and Examined
+
+Description:
+
+The file contains four simulated login records, including three failed login attempts followed by one successful login involving the Admin account.
+
+---
+
+4. Metadata Examination
+
+Evidence E-001
+
+Evidence ID: E-001
+File Name: Suspicious_Activity.txt.txt
+File Size: 299 bytes
+MIME Type: text/plain
+File Status: Allocated
+Examination Tool: Autopsy
+
+Evidence E-002
+
+Evidence ID: E-002
+File Name: Simulated_Login_Events.txt
+File Size: 488 bytes
+MIME Type: text/plain
+File Extension: .txt
+File Status: Allocated
+Logical Location: Logical File Set 5
+Examination Tool: Autopsy
+
+---
+
+5. Evidence Integrity Verification
+
+Evidence E-001
+
+Evidence ID: E-001
+File Name: Suspicious_Activity.txt.txt
+Hash Algorithm: SHA-256
+
+SHA-256 Hash Value:
+
+DDDA3EB31905AC951328961832116B42536972A79FC1755B4D0108456F5697AC
+
+Hash Tool: Windows PowerShell
+
+Verification Result:
+
+The SHA-256 hash was calculated twice using Windows PowerShell. Both calculations produced identical values.
+
+Conclusion: The file remained consistent during the verification checks.
+
+Evidence E-002
+
+Evidence ID: E-002
+File Name: Simulated_Login_Events.txt
+
+MD5 Hash Value:
+
+2C43403E97AC14E6A63510B31550E361
+
+SHA-256 Hash Value:
+
+5593D0655F09ED78A655359BC6BF846B9D9ED7F1D2F3D70912B49EEE5E4AC535
+
+Hash Tools:
+
+- Autopsy
+- Windows PowerShell
+
+Verification Result:
+
+- The MD5 hash calculated using Windows PowerShell matched the value recorded by Autopsy.
+- The SHA-256 hash calculated using Windows PowerShell matched the value recorded by Autopsy.
+
+Conclusion: Both hash values matched during independent verification.
+
+---
+
+6. Metadata Export
+
+Export File: Evidence_Metadata.csv
+Exported From: Autopsy
+Format: CSV (Comma-Separated Values)
+
+Purpose:
+
+To preserve examined evidence metadata in a structured and readable format for investigation documentation and future reference.
+
+---
+
+7. Chain of Custody
+
+Evidence E-001
+
+Evidence ID: E-001
+Evidence Description: Suspicious_Activity.txt.txt
+Prepared By: Ankita Jagtap
+Examination Tool: Autopsy
+Evidence Type: Simulated Digital Evidence
+
+Integrity Verification:
+
+SHA-256 hash calculated twice using Windows PowerShell. Both values matched.
+
+Handling Notes:
+
+The evidence file was examined using Autopsy. Its metadata was reviewed and exported to CSV format for documentation.
+
+Evidence E-002
+
+Evidence ID: E-002
+Evidence Description: Simulated_Login_Events.txt
+Prepared By: Ankita Jagtap
+Examination Tool: Autopsy
+Evidence Type: Simulated Digital Evidence
+
+Integrity Verification:
+
+- MD5 hash calculated using Autopsy and independently verified using Windows PowerShell.
+- SHA-256 hash calculated using Autopsy and independently verified using Windows PowerShell.
+- Both hash values matched during independent verification.
+
+Handling Notes:
+
+The evidence file was examined using Autopsy. Its metadata was recorded and exported in CSV format. Both cryptographic hash values were independently verified using Windows PowerShell.
+
+---
+
+8. Overall Evidence Status
+
+Evidence ID| Examination| Integrity Verification
+E-001| Completed| SHA-256 verified
+E-002| Completed| MD5 and SHA-256 verified
+
+Investigation Status: In Progress
+
+End of Digital Evidence Log
